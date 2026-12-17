@@ -20,11 +20,11 @@ def main():
     # Enable this to test only single vehicle
     #av = OnlyVehicle()
     av = AutonomousVehicle()
-    BasicTrafficLight()
+    # BasicTrafficLight()
     # Enable this to test the coins
-    #GetTheCoins()
+    GetTheCoins()
     # Enable this to test the speed limit
-    BasicSpeedLimit()
+    # BasicSpeedLimit()
 
     killer = GracefulKiller()
     while not killer.kill_now and World().loop:

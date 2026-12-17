@@ -92,6 +92,10 @@ if ~isAlways(coefficient_error == 0)
     error('The lateral coefficient vector does not reconstruct n(t).');
 end
 
+%% Export the lateral total cost in a matlab function
+lat_total_cost_var = simplify(int(sol_opt.r^2,t,0,T));
+lat_total_cost_fun = matlabFunction(lat_total_cost_var, 'Vars', [V,T,n0,b0,c0,nf], 'File', 'lat_total_cost.m');
+
 %% Inspect solutions
 Tval = 4.0;
 Vval = 10.0;

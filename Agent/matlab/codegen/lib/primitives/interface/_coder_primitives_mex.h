@@ -5,7 +5,7 @@
  * File: _coder_primitives_mex.h
  *
  * MATLAB Coder version            : 26.2
- * C/C++ source code generated on  : 21-Oct-2026 13:01:53
+ * C/C++ source code generated on  : 17-Dec-2026 14:57:44
  */
 
 #ifndef _CODER_PRIMITIVES_MEX_H
@@ -29,14 +29,37 @@ emlrtCTX mexFunctionCreateRootTLS(void);
 void unsafe_a_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
                               const mxArray *prhs[7]);
 
+void unsafe_b_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
+                              const mxArray *prhs[7]);
+
+void unsafe_c_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
+                              const mxArray *prhs[7]);
+
 void unsafe_coef_list_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
                                   const mxArray *prhs[6]);
 
 void unsafe_j_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
                               const mxArray *prhs[7]);
 
+void unsafe_lat_coef_list_mexFunction(int32_T nlhs, mxArray *plhs[1],
+                                      int32_T nrhs, const mxArray *prhs[6]);
+
+void unsafe_lat_total_cost_mexFunction(int32_T nlhs, mxArray *plhs[1],
+                                       int32_T nrhs, const mxArray *prhs[6]);
+
+void unsafe_n_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
+                              const mxArray *prhs[7]);
+
+void unsafe_r_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
+                              const mxArray *prhs[7]);
+
 void unsafe_s_opt_mexFunction(int32_T nlhs, mxArray *plhs[1], int32_T nrhs,
                               const mxArray *prhs[7]);
+
+void unsafe_student_collect_primitive_mexFunction(int32_T nlhs,
+                                                  mxArray *plhs[3],
+                                                  int32_T nrhs,
+                                                  const mxArray *prhs[6]);
 
 void unsafe_student_pass_primitive_j0_mexFunction(int32_T nlhs,
                                                   mxArray *plhs[3],

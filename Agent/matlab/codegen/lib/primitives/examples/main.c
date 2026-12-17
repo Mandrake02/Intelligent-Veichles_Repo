@@ -5,7 +5,7 @@
  * File: main.c
  *
  * MATLAB Coder version            : 26.2
- * C/C++ source code generated on  : 21-Oct-2026 13:01:53
+ * C/C++ source code generated on  : 17-Dec-2026 14:57:44
  */
 
 /*************************************************************************/
@@ -75,6 +75,13 @@ You can call entry-point functions multiple times. */
   main_coef_list();
   main_student_stop_primitive_j0();
   main_student_pass_primitive_j0();
+  main_student_collect_primitive();
+  main_lat_coef_list();
+  main_lat_total_cost();
+  main_n_opt();
+  main_b_opt();
+  main_c_opt();
+  main_r_opt();
   /* Terminate the application.
 You do not need to do this more than one time. */
   primitives_terminate();
@@ -92,6 +99,32 @@ void main_a_opt(void)
   t_tmp = argInit_real_T();
   /* Call the entry-point 'a_opt'. */
   t_tmp = a_opt(t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
+void main_b_opt(void)
+{
+  double t_tmp;
+  /* Initialize function 'b_opt' input arguments. */
+  t_tmp = argInit_real_T();
+  /* Call the entry-point 'b_opt'. */
+  t_tmp = b_opt(t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
+void main_c_opt(void)
+{
+  double t_tmp;
+  /* Initialize function 'c_opt' input arguments. */
+  t_tmp = argInit_real_T();
+  /* Call the entry-point 'c_opt'. */
+  t_tmp = c_opt(t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp);
 }
 
 /*
@@ -125,6 +158,59 @@ void main_j_opt(void)
  * Arguments    : void
  * Return Type  : void
  */
+void main_lat_coef_list(void)
+{
+  double lat_coef_list_var[6];
+  double V_tmp;
+  /* Initialize function 'lat_coef_list' input arguments. */
+  V_tmp = argInit_real_T();
+  /* Call the entry-point 'lat_coef_list'. */
+  lat_coef_list(V_tmp, V_tmp, V_tmp, V_tmp, V_tmp, V_tmp, lat_coef_list_var);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
+void main_lat_total_cost(void)
+{
+  double V_tmp;
+  /* Initialize function 'lat_total_cost' input arguments. */
+  V_tmp = argInit_real_T();
+  /* Call the entry-point 'lat_total_cost'. */
+  V_tmp = lat_total_cost(V_tmp, V_tmp, V_tmp, V_tmp, V_tmp, V_tmp);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
+void main_n_opt(void)
+{
+  double t_tmp;
+  /* Initialize function 'n_opt' input arguments. */
+  t_tmp = argInit_real_T();
+  /* Call the entry-point 'n_opt'. */
+  t_tmp = n_opt(t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
+void main_r_opt(void)
+{
+  double t_tmp;
+  /* Initialize function 'r_opt' input arguments. */
+  t_tmp = argInit_real_T();
+  /* Call the entry-point 'r_opt'. */
+  t_tmp = r_opt(t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
 void main_s_opt(void)
 {
   double t_tmp;
@@ -132,6 +218,23 @@ void main_s_opt(void)
   t_tmp = argInit_real_T();
   /* Call the entry-point 's_opt'. */
   t_tmp = s_opt(t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp, t_tmp);
+}
+
+/*
+ * Arguments    : void
+ * Return Type  : void
+ */
+void main_student_collect_primitive(void)
+{
+  double q[6];
+  double T;
+  double V_tmp;
+  boolean_T valid;
+  /* Initialize function 'student_collect_primitive' input arguments. */
+  V_tmp = argInit_real_T();
+  /* Call the entry-point 'student_collect_primitive'. */
+  student_collect_primitive(V_tmp, V_tmp, V_tmp, V_tmp, V_tmp, V_tmp, q, &T,
+                            &valid);
 }
 
 /*

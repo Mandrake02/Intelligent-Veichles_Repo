@@ -8,6 +8,14 @@
             <coderapp.internal.core.mfz.TestRepositoryState id="1" type="coderapp.internal.core.mfz.TestRepositoryState">
               <Tests type="coderapp.internal.core.mfz.TestSpec">
                 <Type>FILE</Type>
+                <Value>/Users/andreamalacarne/Desktop/Uni/Magistrale/SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/Progetto/Agent/matlab/student_test_lateral_collect.m</Value>
+              </Tests>
+              <Tests type="coderapp.internal.core.mfz.TestSpec">
+                <Type>FILE</Type>
+                <Value>/Users/andreamalacarne/Desktop/Uni/Magistrale/SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/Progetto/Agent/matlab/student_test_lateral_other_functions.m</Value>
+              </Tests>
+              <Tests type="coderapp.internal.core.mfz.TestSpec">
+                <Type>FILE</Type>
                 <Value>/Users/andreamalacarne/Desktop/Uni/Magistrale/SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/Progetto/Agent/matlab/student_test_pass_stop_j0.m</Value>
               </Tests>
               <Tests type="coderapp.internal.core.mfz.TestSpec">
@@ -346,13 +354,260 @@
                   <NumOutputs>3</NumOutputs>
                 </Signatures>
               </EntryPoints>
-              <InputTypeRecorderSettings id="80" type="coderapp.internal.interface.project.InputTypeRecorderSettings">
+              <EntryPoints id="80" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>student_collect_primitive.m</Path>
+                </File>
+                <Name>student_collect_primitive</Name>
+                <Signatures id="81" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="82" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="83" type="coderapp.internal.interface.project.Input">
+                    <Name>xTarget</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="84" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="85" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="86" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="87" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>3</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <EntryPoints id="88" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>lat_coef_list.m</Path>
+                </File>
+                <Name>lat_coef_list</Name>
+                <Signatures id="89" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="90" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="91" type="coderapp.internal.interface.project.Input">
+                    <Name>T</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="92" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="93" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="94" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="95" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>1</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <EntryPoints id="96" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>lat_total_cost.m</Path>
+                </File>
+                <Name>lat_total_cost</Name>
+                <Signatures id="97" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="98" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="99" type="coderapp.internal.interface.project.Input">
+                    <Name>T</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="100" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="101" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="102" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="103" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>1</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <EntryPoints id="104" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>n_opt.m</Path>
+                </File>
+                <Name>n_opt</Name>
+                <Signatures id="105" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="106" type="coderapp.internal.interface.project.Input">
+                    <Name>t</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="107" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="108" type="coderapp.internal.interface.project.Input">
+                    <Name>T</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="109" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="110" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="111" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="112" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>1</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <EntryPoints id="113" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>b_opt.m</Path>
+                </File>
+                <Name>b_opt</Name>
+                <Signatures id="114" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="115" type="coderapp.internal.interface.project.Input">
+                    <Name>t</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="116" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="117" type="coderapp.internal.interface.project.Input">
+                    <Name>T</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="118" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="119" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="120" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="121" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>1</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <EntryPoints id="122" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>c_opt.m</Path>
+                </File>
+                <Name>c_opt</Name>
+                <Signatures id="123" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="124" type="coderapp.internal.interface.project.Input">
+                    <Name>t</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="125" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="126" type="coderapp.internal.interface.project.Input">
+                    <Name>T</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="127" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="128" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="129" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="130" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>1</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <EntryPoints id="131" type="coderapp.internal.interface.project.EntryPointFunction">
+                <File type="coderapp.internal.util.mfz.FileSpec">
+                  <Path>r_opt.m</Path>
+                </File>
+                <Name>r_opt</Name>
+                <Signatures id="132" type="coderapp.internal.interface.project.FunctionSignature">
+                  <Inputs id="133" type="coderapp.internal.interface.project.Input">
+                    <Name>t</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="134" type="coderapp.internal.interface.project.Input">
+                    <Name>V</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="135" type="coderapp.internal.interface.project.Input">
+                    <Name>T</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="136" type="coderapp.internal.interface.project.Input">
+                    <Name>n0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="137" type="coderapp.internal.interface.project.Input">
+                    <Name>b0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="138" type="coderapp.internal.interface.project.Input">
+                    <Name>c0</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <Inputs id="139" type="coderapp.internal.interface.project.Input">
+                    <Name>nf</Name>
+                    <Type id="5" type="coderapp.internal.codertype.PrimitiveType"/>
+                  </Inputs>
+                  <NumOutputs>1</NumOutputs>
+                </Signatures>
+              </EntryPoints>
+              <InputTypeRecorderSettings id="140" type="coderapp.internal.interface.project.InputTypeRecorderSettings">
                 <UserSettings type="coderapp.internal.interface.project.InputTypeRecorderUserSettings"/>
               </InputTypeRecorderSettings>
-              <SizeConstraints id="81" type="coderapp.internal.interface.project.SizeConstraints">
+              <SizeConstraints id="141" type="coderapp.internal.interface.project.SizeConstraints">
                 <Value type="coderapp.internal.interface.project.SizeConstraintsValue"/>
               </SizeConstraints>
-              <Types id="82" type="coderapp.internal.codertype.TypeStore">
+              <Types id="142" type="coderapp.internal.codertype.TypeStore">
                 <Types id="5" type="coderapp.internal.codertype.PrimitiveType">
                   <ClassName>double</ClassName>
                   <Size type="coderapp.internal.codertype.Dimension"/>
@@ -462,7 +717,7 @@
                 </Artifacts>
                 <BuildFolder type="coderapp.internal.util.mfz.FileSpec"/>
                 <Success>true</Success>
-                <Timestamp>2026-10-21T13:02:03.514934</Timestamp>
+                <Timestamp>2026-12-17T14:57:59.990046</Timestamp>
               </MainBuildResult>
             </coderapp.internal.mlc.mfz.MatlabCoderProjectState>
           </MF0>

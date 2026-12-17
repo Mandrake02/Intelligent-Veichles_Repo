@@ -5,7 +5,7 @@
  * File: main.h
  *
  * MATLAB Coder version            : 26.2
- * C/C++ source code generated on  : 21-Oct-2026 13:01:53
+ * C/C++ source code generated on  : 17-Dec-2026 14:57:44
  */
 
 /*************************************************************************/
@@ -50,11 +50,25 @@ extern int main(int argc, char **argv);
 
 extern void main_a_opt(void);
 
+extern void main_b_opt(void);
+
+extern void main_c_opt(void);
+
 extern void main_coef_list(void);
 
 extern void main_j_opt(void);
 
+extern void main_lat_coef_list(void);
+
+extern void main_lat_total_cost(void);
+
+extern void main_n_opt(void);
+
+extern void main_r_opt(void);
+
 extern void main_s_opt(void);
+
+extern void main_student_collect_primitive(void);
 
 extern void main_student_pass_primitive(void);
 

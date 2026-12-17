@@ -1,0 +1,1 @@
+[coefs, T, isValid] = student_collect_primitive(10., 100., 0., 0., 0., 2.);

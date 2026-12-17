@@ -5,7 +5,7 @@
  * File: _coder_primitives_api.c
  *
  * MATLAB Coder version            : 26.2
- * C/C++ source code generated on  : 21-Oct-2026 13:01:53
+ * C/C++ source code generated on  : 17-Dec-2026 14:57:44
  */
 
 /* Include Files */
@@ -35,6 +35,8 @@ static const mxArray *b_emlrt_marshallOut(const real_T u);
 
 static real_T c_emlrt_marshallIn(const emlrtStack *sp, const mxArray *src,
                                  const emlrtMsgIdentifier *msgId);
+
+static const mxArray *c_emlrt_marshallOut(const boolean_T u);
 
 static void emlrtExitTimeCleanupDtorFcn(void *r);
 
@@ -89,6 +91,20 @@ static real_T c_emlrt_marshallIn(const emlrtStack *sp, const mxArray *src,
   ret = *(real_T *)emlrtMxGetData(src);
   emlrtDestroyArray(&src);
   return ret;
+}
+
+/*
+ * Arguments    : const boolean_T u
+ * Return Type  : const mxArray *
+ */
+static const mxArray *c_emlrt_marshallOut(const boolean_T u)
+{
+  const mxArray *m;
+  const mxArray *y;
+  y = NULL;
+  m = emlrtCreateLogicalScalar(u);
+  emlrtAssign(&y, m);
+  return y;
 }
 
 /*
@@ -177,6 +193,74 @@ void a_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
 }
 
 /*
+ * Arguments    : const mxArray * const prhs[7]
+ *                const mxArray **plhs
+ * Return Type  : void
+ */
+void b_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  real_T t;
+  st.tls = emlrtRootTLSGlobal;
+  /* Marshall function inputs */
+  t = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "t");
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "V");
+  T = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "T");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[6]), "nf");
+  /* Invoke the target function */
+  t = b_opt(t, V, T, n0, b0, c0, nf);
+  /* Marshall function outputs */
+  *plhs = b_emlrt_marshallOut(t);
+}
+
+/*
+ * Arguments    : const mxArray * const prhs[7]
+ *                const mxArray **plhs
+ * Return Type  : void
+ */
+void c_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  real_T t;
+  st.tls = emlrtRootTLSGlobal;
+  /* Marshall function inputs */
+  t = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "t");
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "V");
+  T = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "T");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[6]), "nf");
+  /* Invoke the target function */
+  t = c_opt(t, V, T, n0, b0, c0, nf);
+  /* Marshall function outputs */
+  *plhs = b_emlrt_marshallOut(t);
+}
+
+/*
  * Arguments    : const mxArray * const prhs[6]
  *                const mxArray **plhs
  * Return Type  : void
@@ -245,6 +329,106 @@ void j_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
 }
 
 /*
+ * Arguments    : const mxArray * const prhs[6]
+ *                const mxArray **plhs
+ * Return Type  : void
+ */
+void lat_coef_list_api(const mxArray *const prhs[6], const mxArray **plhs)
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T(*lat_coef_list_var)[6];
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  st.tls = emlrtRootTLSGlobal;
+  lat_coef_list_var = (real_T(*)[6])mxMalloc(sizeof(real_T[6]));
+  /* Marshall function inputs */
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "V");
+  T = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "T");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "nf");
+  /* Invoke the target function */
+  lat_coef_list(V, T, n0, b0, c0, nf, *lat_coef_list_var);
+  /* Marshall function outputs */
+  *plhs = emlrt_marshallOut(*lat_coef_list_var);
+}
+
+/*
+ * Arguments    : const mxArray * const prhs[6]
+ *                const mxArray **plhs
+ * Return Type  : void
+ */
+void lat_total_cost_api(const mxArray *const prhs[6], const mxArray **plhs)
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  st.tls = emlrtRootTLSGlobal;
+  /* Marshall function inputs */
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "V");
+  T = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "T");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "nf");
+  /* Invoke the target function */
+  V = lat_total_cost(V, T, n0, b0, c0, nf);
+  /* Marshall function outputs */
+  *plhs = b_emlrt_marshallOut(V);
+}
+
+/*
+ * Arguments    : const mxArray * const prhs[7]
+ *                const mxArray **plhs
+ * Return Type  : void
+ */
+void n_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  real_T t;
+  st.tls = emlrtRootTLSGlobal;
+  /* Marshall function inputs */
+  t = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "t");
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "V");
+  T = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "T");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[6]), "nf");
+  /* Invoke the target function */
+  t = n_opt(t, V, T, n0, b0, c0, nf);
+  /* Marshall function outputs */
+  *plhs = b_emlrt_marshallOut(t);
+}
+
+/*
  * Arguments    : void
  * Return Type  : void
  */
@@ -298,6 +482,40 @@ void primitives_terminate(void)
  *                const mxArray **plhs
  * Return Type  : void
  */
+void r_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  real_T t;
+  st.tls = emlrtRootTLSGlobal;
+  /* Marshall function inputs */
+  t = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "t");
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "V");
+  T = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "T");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[6]), "nf");
+  /* Invoke the target function */
+  t = r_opt(t, V, T, n0, b0, c0, nf);
+  /* Marshall function outputs */
+  *plhs = b_emlrt_marshallOut(t);
+}
+
+/*
+ * Arguments    : const mxArray * const prhs[7]
+ *                const mxArray **plhs
+ * Return Type  : void
+ */
 void s_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
 {
   emlrtStack st = {
@@ -325,6 +543,50 @@ void s_opt_api(const mxArray *const prhs[7], const mxArray **plhs)
   t = s_opt(t, v0, a0, sf, vf, af, tf);
   /* Marshall function outputs */
   *plhs = b_emlrt_marshallOut(t);
+}
+
+/*
+ * Arguments    : const mxArray * const prhs[6]
+ *                int32_T nlhs
+ *                const mxArray *plhs[3]
+ * Return Type  : void
+ */
+void student_collect_primitive_api(const mxArray *const prhs[6], int32_T nlhs,
+                                   const mxArray *plhs[3])
+{
+  emlrtStack st = {
+      NULL, /* site */
+      NULL, /* tls */
+      NULL  /* prev */
+  };
+  real_T(*q)[6];
+  real_T T;
+  real_T V;
+  real_T b0;
+  real_T c0;
+  real_T n0;
+  real_T nf;
+  real_T xTarget;
+  boolean_T valid;
+  st.tls = emlrtRootTLSGlobal;
+  q = (real_T(*)[6])mxMalloc(sizeof(real_T[6]));
+  /* Marshall function inputs */
+  V = emlrt_marshallIn(&st, emlrtAliasP(prhs[0]), "V");
+  xTarget = emlrt_marshallIn(&st, emlrtAliasP(prhs[1]), "xTarget");
+  n0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[2]), "n0");
+  b0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[3]), "b0");
+  c0 = emlrt_marshallIn(&st, emlrtAliasP(prhs[4]), "c0");
+  nf = emlrt_marshallIn(&st, emlrtAliasP(prhs[5]), "nf");
+  /* Invoke the target function */
+  student_collect_primitive(V, xTarget, n0, b0, c0, nf, *q, &T, &valid);
+  /* Marshall function outputs */
+  plhs[0] = emlrt_marshallOut(*q);
+  if (nlhs > 1) {
+    plhs[1] = b_emlrt_marshallOut(T);
+  }
+  if (nlhs > 2) {
+    plhs[2] = c_emlrt_marshallOut(valid);
+  }
 }
 
 /*

@@ -5,7 +5,7 @@
  * File: _coder_primitives_info.c
  *
  * MATLAB Coder version            : 26.2
- * C/C++ source code generated on  : 21-Oct-2026 13:01:53
+ * C/C++ source code generated on  : 17-Dec-2026 14:57:44
  */
 
 /* Include Files */
@@ -24,86 +24,103 @@ static const mxArray *c_emlrtMexFcnResolvedFunctionsI(void);
 static const mxArray *c_emlrtMexFcnResolvedFunctionsI(void)
 {
   const mxArray *nameCaptureInfo;
-  const char_T *data[20] = {
-      "789ced5d5d6c23471d9f244e2eb94b729bdc870e2845a8427da077cee53baa84f0572e9b"
-      "8b13c776121354ec8db3b1d7d9af78d71f8954445555850ac1554505"
-      "21413f9e8ac4031212cff7087daa78692528cf7d80ea8007ca1bebd8e37807cfed5eec1b"
-      "c7e3f94bd6e63fffddf9ffe73fe3df6f7766d6017d7cb80f00300eaa",
-      "72eb8dea71aca673b5633fb00b6aefab1d6f223a9441e0b15d07ed3fad1dd39a6a8a65b3"
-      "aaa88222d6af9454bd60c68f75d1b094bc68687251dc3fb51c48b218"
-      "971431d6a8ac573465b9c154572aa6cadf81ac983e8c151490cf1a6711ca8d4a3d1f294c"
-      "7b3d0ef94005cd077a1ef4573ea73fa7fc7388dd300bfba26a2675c1",
-      "30927a5e5224532a8a67717c82f13381d48bfae9ab451a0e6cc4aafa50cd5f5e5233ceed"
-      "843ac0d88710bfa87f68bf7556f4697fedbcc60f8ce30b8c1fb7f9fe"
-      "19260e0eb17f37f49277cb10f3865750f7f3a2a008b29016f2aae80d8ac6a1a9e9de2d55"
-      "f286858c64654a90456f4cb4be12fb9a4f55b5db11ab7fb498a88896",
-      "4df4f2d6374596a58cd57ddba294cecaa2713b22e892757d24af6544d3d4bcbe8ad5ab08"
-      "a62cec799bf7f51d0500e7717ed5651e70fd3106864f8feffdf2931c"
-      "497fe26fbf779ba43f289df2470a37cc1369616ec65758177c6264219d5b0b67f478f02c"
-      "8e88831fa738004627553fc383aab43a9eae39e401da0f245590939a",
-      "6e264d8ba14f43028d71d0ca43f0ef768dbb3731717088bd93e3ae495f57071d20879b7f"
-      "fdf5c74479e8fd5f050648fa83d2ad3c7403e38f43ec4a64d60c4d2f"
-      "49ca51fc2023e776c5ddb02f04180fd1c6437a8b791875c803b49f229222a9c9a22837fa"
-      "a7957f06809d7f1e61fcb8cdf31b983838c4dec9f1d6d8c7907868e5",
-      "9da93bef0c91f407a55b79c7edf3cfac3f5ade3cdedff5cd1b39211adf084a6b7b8bcb8c"
-      "7718efd8db7dc5210fd06e415123ed50cf3b1ed05edef911260e0eb1"
-      "7772bc35f431f5cf3bfc3f3fbf44d21f14da79872f840463b5246d46d73311ffdd706cda"
-      "67b27937fa78a7d5f134e99007683f9b8ba9a0537dda8d7afe1904ed",
-      "e59f07983838c47e31e6dd605fdf5148e1e55f08f3cfb7fe2dbe48d21f14daf9a7e4df9a"
-      "ca05b5bb86189f9f89aeebc65274e13ee31feaf8a7d5e79e11873c40"
-      "7b5a130f92b2d5c89a4e3bef0c013bef7c86f1e336cfaf63e2e0107b27c75bbd8fad2146"
-      "0a1fff51fc3351be79e655fecb24fd41a19d6f32bbc6ce4ee4e07845",
-      "9c091ad2743cb7b93e9b08d0c33729ccf5b4ec2b332c68e9a57d6597801ddf7be97ec2de"
-      "d764f795a55e27fb7cf1c717e74749fa83423bdecff0bbdb01f5dec1"
-      "51ec7e26a16713259e4f4cfbe9c17b860755e9d0beb24a48a0310e5a796818b49787ba70"
-      "5f59a5af89afb3fc8bf03cd7a72f7cc343d21f14da79e8e870a1ec2f",
-      "6d4ac75b79b5e48b97f81d85cf84180fd1c6436c9eabb9bd55fe19016c9eab22294cbbd8"
-      "3c973b7f5068e71b36cfd5dc8e8adb79aef3fa83f50f62fd552dc5ca"
-      "7d26a01fc72f83f6e2f8ab983838c4ded17d5a95bead3d39d08ae37f923f1e21e90f0aed"
-      "38cecf6b33994469261098350ff9f46a809f5bd1299abf4a61aeef56",
-      "1c377a04c7af80dec371a307705c7ee539b6cf16b41fc7fdf3076945e165756d7e71ba1c"
-      "8a486b429ea7e8fd8e14e6fa6ec571a147707c14f41e8e0b3d80e3bf"
-      "7fc1cfd69341fb713c1fd3e3a6b2b5972d6be5fda3c3958c9008ad53348f9fc25cdfad38"
-      "9eeb111c1f03bd87e3b91ec0f1bfffe1c37192fea0742b8ebbfd9d8f",
-      "93d871f0c8582fee2d185a58ce9667e716b71b7182e178f3fa7138ae9fd31facffb2833f"
-      "683735539093690d2e7cd28eebe30dc78ab48aeb3fc4c4c121f68efe"
-      "9e46bd8fc9bd4f461ad77ff3d27fbf4ed21f14da713d20cc059636d389c46a767a595766"
-      "d6eede9f3300c37554dce2fa0fcee90fd6ff25077fd0de7c6f4d3237",
-      "85c4432bce5f05769c6f753fd5cf31717088fde2eda7b2fa9ce07e9715c2fbfcfff3e3d7"
-      "d8bc0c780af3eb9a6a6eac068e17b4e85c6979c9b79e2e2ec5289a5f"
-      "6778501552e3a9c9deef5332a29d8738d05e1eea867dbdcdfb9aecfb66df9c21cb432fbf"
-      "7d789da43f28b4f3502250286e1b3bcbc1055f36f39d8d6d7f34244c",
-      "51b43ec078a82aadce77e1f2ce21c7336cd235c30a8176fe990076fe7984f1e336cf3fc1"
-      "c4c121f68bc13fd53eae300fadbcf3b7e71f4c92f4078576ded9bf77"
-      "b82d8beaf2ea5ae944094617d3fe586e83a27da28c77aad22aefb0f7cbea62e39d4960e7"
-      "1df67e993dde6e5d6761ef975585bd5ff664f5a730d7d3b2ce62ffad",
-      "bede5967b906da3bbfd54df715ffd7e704713f4d789d25fdfc875e92fea0d08efbc5cdd8"
-      "bd823f53389113c5d24622a7ec4d492a9bdfa20e0f3ab4ce929baafd"
-      "6638ed3c741db49787ba709da5d6d764d75942d36479e8f36fbffc2c497f50ba9587dcee"
-      "f3ca680b612d96383a50ca7be5dccebdc854307a02180f311eb2b7db",
-      "ed78b2ff2f833a0d51cf4337407b79e82d4c1c1c62bf183cd4d0d784df2321cd4393d9ef"
-      "df22e90f4ab7f290dbfb57bdbc563c59db5dd2e678399bcb2cc9fcd6"
-      "7d833d0f51c7436cdda5b9bd55feb909ecfcc3d65decf1b2751777fea0d0ce37b4afbb4c"
-      "7dadf9f523c8f9b8fa3f7ab679fdfd881df4f1e146dc79f7abcdeb85",
-      "d739f9c58d97c1da0840f11fea1097a1c078384c3c4f8ef7f67a962559dcc90bba2ee693"
-      "c9067fef3ed3dc9f53bf7e05390fd7af594ff3eb9dfa75d8f3f8fafb"
-      "91f33cb5b245eb93b03e0fad0b3e1b00e051c3e70beb23a8c7750ec409daf7d03ffca03a"
-      "fae947f40144f720fa20a20f21fa25441f46f41144bf8ce857107d14",
-      "d1c7107d1cd1af223a87e813883e89e8d710fd3aa2c367f166d2e7e2ef7e4cf900a6dc83"
-      "291fc4940f61ca2f61ca8731e52398f2cb98f22b98f2514cf918a67c"
-      "1c537e1553ce61ca2730e59398f26b98f2eb98f21b98f29b002fa7e73574e83862afe36a"
-      "adc2f3de17e0781a9eff3bc4de8fe870ac0c9df3b80f3450007b4006",
-      "62dbfeae08cccf4798f6bbcdcf38a2a3e7eb881dcd0fecc276e701c6f5418bedc33dc7c1"
-      "f3571cda0775b7ed81713f6c31ee514447cf4f39c40d31b495fea848"
-      "af8c33dcbc89dbf6e1fe1f0d3cff170eedeb34bed03a6e696b0f1ba7b576b1fb82c78e13"
-      "961f961f969fa7971f86c355e9d6fbf36e8dfb618b71b3fb19bb7e51",
-      "be47b87534b779984074f47cf477e4d03cc0393412edaf08ade3993d273fbe7db47c5f23"
-      "98fb235cbbd0f5a93ee408c569ff82dbf52d80d1e1fad645f79fc2d4"
-      "3f0aecf2a4f91dc4ac07b3fe7cbafe8731f975bb4efc01a243e947ece83af1034cbd9d5a"
-      "2786f23f3167f0d5",
+  const char_T *data[25] = {
+      "789ced5d4b6c234919ae64924c3293643c99f78bd76a670eec8c93388913ad78d88e9371"
+      "e2d88eed24dea02569db1dbb9d7e38ee8e1f91160d5aad7681150c0f"
+      "014262117b5a240e2b56da1bd21e614e0810bb122cec0d0eb01ae000dcb06357e2ae714d"
+      "f7c49e725c5dbf64b5fffabbebffebaff2f7755757b741976fa90b00",
+      "300caaf2da3bd5ed504db7d5b6dd402fa8bdabb6bd81e8507a418fee3868ff566d9b5064"
+      "8d2f6a5545e624fee04841ceee6ad1529657cb4a8e571531cf27f72d"
+      "5b82c84705898fd42b818a26cdd5990e948aa9f2dd93e613db915d09e4d2ea618462bd72"
+      "908f4d4c7b7b0cf2810a9a0f743fe8af78447fb0fe8b06fea05dd576",
+      "93bcac6d643955ddc8e60449d0843c7f18c707183f67917a513f5db548973cc14855efab"
+      "f9cb0972cab89d5007187b1fe217f50fed970f8b3eecaeed57ff8171"
+      "fc17e3c76cbebf8789c386d8bfe47dd1bea2f239d5cec9c91ccf499cc825b89cccdb6779"
+      "755b53b2f61559b02f7129a19c294ee4ed11befc93482a2e59566e87",
+      "cafda34478892fdb78bbaffc4b11452155eebe555e48a4455ebd1de2b242f9f8504e49f1"
+      "9aa6d85d15ab5de234918bdb1bf7f51d0900e3717ec6641e70fd3104"
+      "faf7b73ffdd1071992fef89f7ff936497f50dae58f146e687b8273d2e1da0d702e3ee44c"
+      "64fc4ba96c74f6308e90811fa338004627553fc383aa343b9ece19e4",
+      "01dab70499133794acb6a195197a3f24501f07ad3c04bfb76adc7d1b13870db1b773dc35"
+      "e8ebeaa003e470f34f6fbc4f9487defcb1e704497f503a95872e60fc"
+      "d910bb149ad0bce33382b413dd4a8999757e7dc9e5058c8768e3a16c93791834c803b4ef"
+      "239224c81b795eacf74f2bff9c007afe7988f16336cf5fc7c46143ec",
+      "ed1c6ff57d0c898756de19bdf3933e92fea0742aef98bdfe9970878bcba5e4ba6b4acd70"
+      "e1687056f0c7a7e718ef30ded1b7fbb4411ea0bd0c45f5b4433deff4"
+      "80d6f2ced73071d8107b3bc75b5d1f537fbde3fbe7c72749fa83423beff876bd9cba5010"
+      "96c38154c83db6141977696cde8d3ede69763c8d18e401da0fe7622a",
+      "e87430ed463dfff482d6f2cf7d4c1c36c47e3ce6dd605fdf9148e1e51f09f3cfe7ffcd3f"
+      "4fd21f14daf9a7e05e19cdcc2a632a1f9d728403597526ec5c64fc43"
+      "1dff347bdd33609007684f28fcd686586e644da79d77fa809e77fe86f16336cfaf62e2b0"
+      "21f6768eb7833e2e0f3152f8f88ffc6f89f2cdf5977d5749fa83423b",
+      "dfa4d6d5b5b5d056e92eef985585f16866393011f3d0c3379b98e3695957a696a1c54aeb"
+      "ca4e023dbe5be97c42dfd764d7956dbe4af6fae257cf4f0d92f40785"
+      "76bc77f8d6573df2fcd64e643115cba663059f2f36eea607ef191e54a54debca2a2181fa"
+      "3868e5a17ed05a1eeac0756595be267e9fe55f84e7b93e7ceed91e92",
+      "fea0d0ce433bdbcea2bbb02c94567272c1152df8d6245fcacb7888361e62f35c8dedcdf2"
+      "cf0060f35c15d9c4b48bcd7399f3078576be61f35c8deda8989de73a"
+      "aa3f587f2fd65fd592af9c6702fa71fc14682d8ebf8c89c386d8dbba4eabd2b7b52b075a"
+      "71fcd7e2fb0324fd41a11dc77d538a23152b383c9e096ddb9758f0f8",
+      "26ef66299abfdac41cdfa938ae5a04c74f03ebe1b86a011c17bffa0c5b670b5a8fe3eea9"
+      "ad8424f944d93f353d5ef486043f97f351f47cc726e6f84ec571ce22"
+      "383e08ac87e39c0570fc9de7dcec7e32683d8ee722d9a826adc4d345a598dcd9be9be262"
+      "de0045f3f89b98e33b15c73316c1f121603d1ccf5800c7fffeee8361",
+      "92fea0742a8e9b7dcfc75ea434bba306f271a7aa2c89e9e2c4e4f46a3d4e301c6f5c3f0e"
+      "c7b347f407eb3f65e00fda3545e3c48d84026f7cd28eebc375db8a34"
+      "8bebaf61e2b021f6b6be4fe3a08fc93d4f461ad77ff6e2ff3e4dd21f14da71ddc34d7a66"
+      "9613b1d8427a7c2e2b39fc638b932a60b88e8a595cbf77447fb0fe2b",
+      "06fea0bdf1da9a8dcc28120fad387f06e871bed9f5543fc0c46143ecc76f3d55b9cf09ae"
+      "77b94b789dff7f5e7f85cdcb80a730bfaec85a70c153722ae1c9c2dc"
+      "8c2b90c8cf44289a5f6778501552e3a9c1daef7d32a29d876ca0b53cd409eb7a1bf735d9"
+      "e7cd3eeb20cb432f7d7ffb3c497f5068e7a1986737bfaaaecdcd3a5d",
+      "e9d40bc15577d8cb8d52747f80f150559a9defc2e5dd866c0fb129aba8e51068e79fb340"
+      "cf3f0f317ecce6f99b98386c88fd78f04fb58f2bcc432beffcf9d6fd"
+      "1192fea0d0ce3bc9f9ed559197e716fc853d69363c9d704732418ad68932dea94ab3bcc3"
+      "9e2f3b101def8c003defb0e7cbf4f176ea7d16f67c5955d8f3654f56",
+      "ff26e6785aeeb3e8dfd5679dfb2ce7406be7b73ae9bce2913e2788fb09c2f75912b71ed8"
+      "49fa83423beee79723f3bbeed4ee9e18cb1782b18c141f156436bf45"
+      "1d1eb4e93e4b66b4f6ce70da79e83c682d0f75e07d965a5f93bdcfe21d27cb431f7ff1a5"
+      "4f90f407a55379c8ec3aaf94e25c5222b19d2da9182f66d6e643a3b3",
+      "e13dc07888f190bedd66c793febf0c0e68887a1eba005acb43dfc5c46143ecc78387eafa"
+      "9af07324a4796824fd95cb24fd41e9541e327bfe9a2dfaf37bfef519"
+      "65d227a633a919d1b7b2a8b2eb21ea7888dd77696c6f967f2e023dffb0fb2efa78d97d17"
+      "73fea0d0ce37ecbe4b633b2ac7f5be4b4211453ea1d5ff85852e1e5a",
+      "71fe1268ed7546279d573cd2e70471ffe65f9ed9ae6c49f97b77eaa34f92f4078576dc8f"
+      "a616a7a7763d8ea03fa12e4e72dcbcba250b14e13ec383aa347b9d31"
+      "84e8681ea05de42a711c5e6bd0ce3f97819e7f1e62fc98cdf3373071d8107b3bc79bae8f"
+      "09cf6fbdf257b2bcf3c22fff7093a43f289dca3b66e7c50bc5f5c0d4",
+      "d8ea7a61712f5ef4973201c91fe5003dbcb38939feb8be276518d1517fd05ef9edd7bf2b"
+      "85767cbf025a8befaf63e2b021f676e37bfdbb5200a017dfbf13981b"
+      "23e90f4aa7e2bbd9eb8aede9fcd4b263c7cbc70291e4a26bc7e9f6cdcecc337c47c52cbe"
+      "1fd51facdfe87d86b245de677815e8f1dc0aef3394dbf03e43d238fe",
+      "bb37fa8749fa83d2a9386ef63c3d58e097270ab964d2b352f2244ac1883aa1b1f3f447e5"
+      "b8e078dc22387e0d580fc7e316c0f1f92f2cb0e7b841ebcfc7c3bcaf"
+      "100b0b254e9adb893be7b450617427c4cec71f91e382e3098be0f875603d1c4f5800c7df"
+      "7cfbf7ec3d50e029bc5f5c49b914591283be4cc13bea70c4836ae535",
+      "500cc70dea6f178ee72c82e33780f5703c67011cffc5e71e5c22e90f4aa7e2b8d9f37171"
+      "d1bbb727a6f329af3310f1ba3979da35e6a2e8bd4a1fdd6a7cfc00b2"
+      "3faefe7bb71ad7df8dd841976fa91e7742371bd70b8f33f28b1b2fbdb51180aeb7873ac4"
+      "6528309ef79e6decefc9f15e5fcf9c20f26b392e9be5731b1b75fe42",
+      "187f46fdfa19643f5cbfdeeb6d7cbc51bf7eaaf7f1f57723fbf5d4caa6cb9f58f9335a51"
+      "cab6feba8fadfce1e4d20107e204ed7be81f7e501dfd7423fa0944ef"
+      "41f45e44ef43f49388de8fe803887e0ad14f23fa20a20f21fa30a29f41741ba29f45f411"
+      "443f87e8e711fd02a25f44f44b887e19d1af20fa5544bf86e8d7015e",
+      "ba4c7cefc6949fc094f760ca7b31e57d98f29398f27e4cf900a6fc14a6fc34a67c10533e"
+      "84291fc6949fc194db30e56731e52398f27398f2f398f20b98f28b98"
+      "f24b98f2cb98f22b98f2ab98f26b98f2eb98f21b002ffbbf93ba01368cd8a16eab5578d4"
+      "f325dcf90bdcff6dc4de8de8704cf71d719b040ad805712002be65df",
+      "2b02f3f31b4cfbcde607b74e0aee9f45ec687e2076b43a0f30aeb79a6c1fee7942b8ff5d"
+      "83f641dd6c7b0ece939a8c7b10d1d1fd370de28658df4c7f54c42ae3"
+      "0cb7aede6cfbce213abaff0f0ddad76e7ca175dcd2d61e364e6bed62e7058f1d272c3f2c"
+      "3f2c3f4f2f3f0c87abd2a9e7e79d1af77b4dc6cdce67f4fa71f91de1",
+      "ee2f9acdc3594447f747ffcf18cd039c8a21d1fe8ad03a9ed975f2e3db47cbef95e581e5"
+      "81e5815d97b3eb2a969ffa2dcbcfe3b74f3b3f214c7e70ed45d7d374"
+      "215b2846ef2530bb1e076074b81ee7b8fbdfc4d43f08f4f2a4f9edc5ac5f63fdf974fdf7"
+      "63f26b765ddb5b880ea51bb1a3ebdaee63ea6dd7ba3628ff07ea4cf1",
+      "4e",
       ""};
   nameCaptureInfo = NULL;
-  emlrtNameCaptureMxArrayR2016a(&data[0], 43376U, &nameCaptureInfo);
+  emlrtNameCaptureMxArrayR2016a(&data[0], 56208U, &nameCaptureInfo);
   return nameCaptureInfo;
 }
 
@@ -142,7 +159,7 @@ mxArray *emlrtMexFcnProperties(void)
       101U, 114U, 116U, 105U, 101U, 115U, 0U,   0U,   0U,   0U,   72U,  97U,
       110U, 100U, 108U, 101U, 0U,   0U,   0U,   0U,   0U,   0U,   0U,   0U};
   xEntryPoints =
-      emlrtCreateStructMatrix(1, 10, 7, (const char_T **)&epFieldName[0]);
+      emlrtCreateStructMatrix(1, 17, 7, (const char_T **)&epFieldName[0]);
   xInputs = emlrtCreateLogicalMatrix(1, 7);
   emlrtSetField(xEntryPoints, 0, "QualifiedName",
                 emlrtMxCreateString("student_pass_primitive"));
@@ -305,14 +322,129 @@ mxArray *emlrtMexFcnProperties(void)
   emlrtSetField(xEntryPoints, 9, "TimeStamp",
                 emlrtMxCreateDoubleScalar(740275.7244791667));
   emlrtSetField(xEntryPoints, 9, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 6);
+  emlrtSetField(xEntryPoints, 10, "QualifiedName",
+                emlrtMxCreateString("student_collect_primitive"));
+  emlrtSetField(xEntryPoints, 10, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(6.0));
+  emlrtSetField(xEntryPoints, 10, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(3.0));
+  emlrtSetField(xEntryPoints, 10, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 10, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/student"
+                    "_collect_primitive.m"));
+  emlrtSetField(xEntryPoints, 10, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.5902546296));
+  emlrtSetField(xEntryPoints, 10, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 6);
+  emlrtSetField(xEntryPoints, 11, "QualifiedName",
+                emlrtMxCreateString("lat_coef_list"));
+  emlrtSetField(xEntryPoints, 11, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(6.0));
+  emlrtSetField(xEntryPoints, 11, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(1.0));
+  emlrtSetField(xEntryPoints, 11, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 11, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/lat_coe"
+                    "f_list.m"));
+  emlrtSetField(xEntryPoints, 11, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.6150578704));
+  emlrtSetField(xEntryPoints, 11, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 6);
+  emlrtSetField(xEntryPoints, 12, "QualifiedName",
+                emlrtMxCreateString("lat_total_cost"));
+  emlrtSetField(xEntryPoints, 12, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(6.0));
+  emlrtSetField(xEntryPoints, 12, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(1.0));
+  emlrtSetField(xEntryPoints, 12, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 12, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/lat_tot"
+                    "al_cost.m"));
+  emlrtSetField(xEntryPoints, 12, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.6150578704));
+  emlrtSetField(xEntryPoints, 12, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 7);
+  emlrtSetField(xEntryPoints, 13, "QualifiedName",
+                emlrtMxCreateString("n_opt"));
+  emlrtSetField(xEntryPoints, 13, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(7.0));
+  emlrtSetField(xEntryPoints, 13, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(1.0));
+  emlrtSetField(xEntryPoints, 13, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 13, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/n_opt.m"));
+  emlrtSetField(xEntryPoints, 13, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.6150578704));
+  emlrtSetField(xEntryPoints, 13, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 7);
+  emlrtSetField(xEntryPoints, 14, "QualifiedName",
+                emlrtMxCreateString("b_opt"));
+  emlrtSetField(xEntryPoints, 14, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(7.0));
+  emlrtSetField(xEntryPoints, 14, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(1.0));
+  emlrtSetField(xEntryPoints, 14, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 14, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/b_opt.m"));
+  emlrtSetField(xEntryPoints, 14, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.6150578704));
+  emlrtSetField(xEntryPoints, 14, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 7);
+  emlrtSetField(xEntryPoints, 15, "QualifiedName",
+                emlrtMxCreateString("c_opt"));
+  emlrtSetField(xEntryPoints, 15, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(7.0));
+  emlrtSetField(xEntryPoints, 15, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(1.0));
+  emlrtSetField(xEntryPoints, 15, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 15, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/c_opt.m"));
+  emlrtSetField(xEntryPoints, 15, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.6150578704));
+  emlrtSetField(xEntryPoints, 15, "Visible", emlrtMxCreateLogicalScalar(true));
+  xInputs = emlrtCreateLogicalMatrix(1, 7);
+  emlrtSetField(xEntryPoints, 16, "QualifiedName",
+                emlrtMxCreateString("r_opt"));
+  emlrtSetField(xEntryPoints, 16, "NumberOfInputs",
+                emlrtMxCreateDoubleScalar(7.0));
+  emlrtSetField(xEntryPoints, 16, "NumberOfOutputs",
+                emlrtMxCreateDoubleScalar(1.0));
+  emlrtSetField(xEntryPoints, 16, "ConstantInputs", xInputs);
+  emlrtSetField(xEntryPoints, 16, "ResolvedFilePath",
+                emlrtMxCreateString(
+                    "/Users/andreamalacarne/Desktop/Uni/Magistrale/"
+                    "SecondoAnno-PrimoSemestre/IntelligentVeichles-Papini/"
+                    "Progetto/Agent/matlab/r_opt.m"));
+  emlrtSetField(xEntryPoints, 16, "TimeStamp",
+                emlrtMxCreateDoubleScalar(740333.6150578704));
+  emlrtSetField(xEntryPoints, 16, "Visible", emlrtMxCreateLogicalScalar(true));
   xResult =
       emlrtCreateStructMatrix(1, 1, 7, (const char_T **)&propFieldName[0]);
   emlrtSetField(xResult, 0, "Version",
-                emlrtMxCreateString("26.2.0.3386108 (R2026b)"));
+                emlrtMxCreateString("26.2.0.3476561 (R2026b) Update 3"));
   emlrtSetField(xResult, 0, "ResolvedFunctions",
                 (mxArray *)c_emlrtMexFcnResolvedFunctionsI());
   emlrtSetField(xResult, 0, "Checksum",
-                emlrtMxCreateString("L0B6Ggyyi9S9BfhTUnaleF"));
+                emlrtMxCreateString("xDkMxaxCK7OBHFPLXUm6HD"));
   emlrtSetField(xResult, 0, "EntryPoints", xEntryPoints);
   emlrtSetField(xResult, 0, "AuxData",
                 emlrtMxCreateRowVectorUINT8((const uint8_T *)&v, 216U));

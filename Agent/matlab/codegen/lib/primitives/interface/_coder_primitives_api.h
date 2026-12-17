@@ -5,7 +5,7 @@
  * File: _coder_primitives_api.h
  *
  * MATLAB Coder version            : 26.2
- * C/C++ source code generated on  : 21-Oct-2026 13:01:53
+ * C/C++ source code generated on  : 17-Dec-2026 14:57:44
  */
 
 #ifndef _CODER_PRIMITIVES_API_H
@@ -40,6 +40,16 @@ real_T a_opt(real_T t, real_T v0, real_T a0, real_T sf, real_T vf, real_T af,
 
 void a_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
 
+real_T b_opt(real_T t, real_T V, real_T T, real_T n0, real_T b0, real_T c0,
+             real_T nf);
+
+void b_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
+
+real_T c_opt(real_T t, real_T V, real_T T, real_T n0, real_T b0, real_T c0,
+             real_T nf);
+
+void c_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
+
 void coef_list(real_T v0, real_T a0, real_T sf, real_T vf, real_T af, real_T tf,
                real_T coef_list_var[6]);
 
@@ -49,6 +59,21 @@ real_T j_opt(real_T t, real_T v0, real_T a0, real_T sf, real_T vf, real_T af,
              real_T tf);
 
 void j_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
+
+void lat_coef_list(real_T V, real_T T, real_T n0, real_T b0, real_T c0,
+                   real_T nf, real_T lat_coef_list_var[6]);
+
+void lat_coef_list_api(const mxArray *const prhs[6], const mxArray **plhs);
+
+real_T lat_total_cost(real_T V, real_T T, real_T n0, real_T b0, real_T c0,
+                      real_T nf);
+
+void lat_total_cost_api(const mxArray *const prhs[6], const mxArray **plhs);
+
+real_T n_opt(real_T t, real_T V, real_T T, real_T n0, real_T b0, real_T c0,
+             real_T nf);
+
+void n_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
 
 void primitives_atexit(void);
 
@@ -60,10 +85,22 @@ void primitives_xil_shutdown(void);
 
 void primitives_xil_terminate(void);
 
+real_T r_opt(real_T t, real_T V, real_T T, real_T n0, real_T b0, real_T c0,
+             real_T nf);
+
+void r_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
+
 real_T s_opt(real_T t, real_T v0, real_T a0, real_T sf, real_T vf, real_T af,
              real_T tf);
 
 void s_opt_api(const mxArray *const prhs[7], const mxArray **plhs);
+
+void student_collect_primitive(real_T V, real_T xTarget, real_T n0, real_T b0,
+                               real_T c0, real_T nf, real_T q[6], real_T *T,
+                               boolean_T *valid);
+
+void student_collect_primitive_api(const mxArray *const prhs[6], int32_T nlhs,
+                                   const mxArray *plhs[3]);
 
 void student_pass_primitive(real_T v0, real_T a0, real_T sf, real_T vfmin,
                             real_T vfmax, real_T Tmin, real_T Tmax,
